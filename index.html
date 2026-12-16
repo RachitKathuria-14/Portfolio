@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rachit Kathuria, data, code and leadership</title>
+<meta name="claude:search" content="Personal portfolio of Rachit Kathuria, a Computer Science and Big Data Analytics undergraduate, on one scrolling page with Home, Work, Journey and Skills sections. Visitors filter by Analytics, Engineering or Leadership in an animated SQL-style query panel, and tap skills.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--ink:#101826;--mute:#526079;--line:#d5dbe7;--gold:#f2b134;--mark:#8a5a00;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101826;--card:#18233a;--ink:#e8ecf2;--mute:#9aa6bd;--line:#2a3854;--mark:#f2b134;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101826;--card:#18233a;--ink:#e8ecf2;--mute:#9aa6bd;--line:#2a3854;--mark:#f2b134;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "Public Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:28px}
+h3{font-size:1.25rem;margin-bottom:8px}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding:14px 22px}
+nav a{text-decoration:none;margin-right:16px;font-size:.93rem}
+nav a:hover{color:var(--mark)}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:36px;align-items:center;padding-top:56px;padding-bottom:40px}
+.hero>div>*{animation:in .8s cubic-bezier(.2,.7,.2,1) both}
+.hero p{margin:20px 0;color:var(--mute);max-width:52ch;animation-delay:.12s}
+@keyframes in{from{opacity:0;transform:translateY(22px)}}
+canvas{width:100%;height:340px}
+.lens{display:flex;flex-wrap:wrap;gap:8px;animation-delay:.24s}
+button{font:600 .95rem "Public Sans",sans-serif;background:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:9px 18px;cursor:pointer;transition:background .25s,transform .2s}
+button:hover{transform:translateY(-2px)}
+button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#101826}
+section{padding-top:130px}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:3px;z-index:15;background:linear-gradient(90deg,#7c3aed,#4169e1);transform-origin:0;transform:scaleX(var(--p,0))}
+.hero{transform:translateY(calc(var(--sy,0)*.22px));opacity:calc(1 - var(--sy,0)/650)}
+.js .rv:not(.seen){opacity:0}.rv.seen{animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;padding-top:140px;text-align:center}
+.stats b{display:block;font:700 clamp(2.6rem,6vw,4.2rem) "Bricolage Grotesque",sans-serif;color:var(--mark)}
+.chaps{padding-bottom:60px}.chap{position:sticky;top:calc(84px + var(--i)*26px);min-height:62vh;margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,5vw,56px);box-shadow:0 -20px 50px -30px #000}
+.chap h3{font-size:clamp(2rem,6vw,3.6rem);margin:6px 0 16px}.chap .tech{font-size:1rem}.chap p{max-width:60ch;color:var(--mute);margin-bottom:10px}
+.mq{overflow:hidden;margin-top:130px;border-block:1px solid var(--line);padding:18px 0}
+.mq div{display:flex;gap:44px;width:max-content;animation:mq 32s linear infinite;font:700 1.6rem "Bricolage Grotesque",sans-serif;color:var(--mute)}
+.mq:hover div{animation-play-state:paused}.mq span:nth-child(3n){color:var(--mark)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.big{font:700 clamp(2rem,6vw,4.4rem)/1.1 "Bricolage Grotesque",sans-serif;margin-top:150px;max-width:18ch}
+.big em{font-style:normal;color:var(--mark)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:20px}
+.item{transition:opacity .4s}
+.off{opacity:.38}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.tech{color:var(--mark);font-size:.9rem;font-weight:600;margin-bottom:10px}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600}
+details[open]>*:not(summary){animation:in .45s both}
+ul{padding-left:20px;margin-top:8px}
+.time{border-left:2px solid var(--line);padding-left:26px}
+.role{position:relative;padding-bottom:30px}
+.role::before{content:"";position:absolute;left:-34px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+.role small,.mute{color:var(--mute);display:block;font-size:.9rem}
+.js .role{opacity:0;transform:translateX(-18px);transition:opacity .6s,transform .6s}
+.js .role.seen{opacity:1;transform:none}
+.js .role.seen.off{opacity:.38}
+.skills p{border-top:1px solid var(--line);padding:16px 0}
+footer{margin-top:72px;border-top:1px solid var(--line);padding-top:48px;padding-bottom:40px}
+.mail{font:700 clamp(1.2rem,4vw,2.2rem) "Bricolage Grotesque",sans-serif;overflow-wrap:anywhere}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .2s;min-height:350px}
+code{font:.92rem/1.7 ui-monospace,monospace;color:var(--mute)}code b{color:var(--mark)}
+#rows a{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;border-top:1px solid var(--line);text-decoration:none;animation:row .45s both;transition:background .2s,padding .2s}
+#rows a:hover{background:var(--bg);padding-left:18px}#rows span{color:var(--mute);font-size:.85rem;text-align:right}
+#rows a:first-child{margin-top:14px}
+@keyframes row{from{opacity:0;transform:translateX(30px)}}
+.tiles a,article{transition:transform .25s,border-color .25s,opacity .4s}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:24px}
+.tiles a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none}
+.tiles b{display:block;font:700 2.4rem "Bricolage Grotesque",sans-serif;color:var(--mark)}
+.tiles a:hover,article:hover{transform:translateY(-4px);border-color:var(--gold)}
+[data-page]{animation:in .5s both}[hidden]{display:none!important}
+nav a[aria-current]{color:var(--mark);font-weight:600}
+#chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+label{display:block;font-weight:600;font-size:.9rem;margin-top:14px}
+input,textarea{display:block;width:100%;margin-top:4px;padding:11px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px}
+.btn{display:inline-block;margin:18px 0 8px;background:var(--gold);color:#101826;padding:11px 22px;border-radius:99px;font-weight:600;text-decoration:none}
+.links{display:flex;gap:10px;margin-bottom:14px}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink)}.btn.ghost:hover{border-color:var(--gold)}.pl{display:flex;flex-wrap:wrap;gap:10px}.pl .btn{margin:16px 0 0}
+.links a{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:6px 14px 6px 7px;text-decoration:none;font-size:.88rem;transition:border-color .2s}
+.links a:hover{border-color:var(--gold)}
+.links i{font:700 .8rem/1 sans-serif;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:#101826}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:32px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .role{opacity:1;transform:none}}
+:root,:root:not([data-theme="light"]),:root[data-theme="dark"],:root[data-theme="light"]{--bg:#0d0a1f;--card:#171233;--ink:#efecff;--mute:#aaa3cc;--line:#2f2860;--gold:#6a5cf0;--mark:#b6a6ff;color-scheme:dark}
+body{background:radial-gradient(900px 520px at 85% -5%,#27379a55,transparent),radial-gradient(700px 500px at 0 35%,#5b24a03d,transparent),var(--bg)}
+button[aria-pressed="true"],.btn,.links i{background:linear-gradient(120deg,#7c3aed,#3b5bdb);border-color:transparent;color:#fff}
+.q{box-shadow:0 30px 70px -35px #4f46e5}
+#intro{position:fixed;inset:0;z-index:20;background:linear-gradient(150deg,#1b0f45,#0d0a1f 55%,#14236b);display:flex;flex-direction:column;justify-content:center;padding:0 8vw;cursor:pointer;transition:clip-path .9s cubic-bezier(.75,0,.2,1);clip-path:inset(0 0 0 0)}
+#intro.gone{clip-path:inset(0 0 100% 0)}
+#intro div{overflow:hidden}
+#intro span{display:block;font:700 clamp(2.2rem,8vw,6rem)/1.15 "Bricolage Grotesque",sans-serif;color:#efecff;animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+#intro div:nth-child(2) span{animation-delay:.55s;color:#b6a6ff}
+#intro div:nth-child(3) span{animation-delay:1.1s;color:#7f9bff}
+#intro small{position:absolute;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:8vw;color:#aaa3cc}
+@keyframes rise{from{transform:translateY(110%)}}
+.intro .hero>div>*{animation-play-state:paused}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px;margin-top:10px}
+.ch{font-size:1.7rem;margin:24px 0 22px}.sub{margin:0 0 20px;font-weight:600;color:var(--mark)}
+.role summary{list-style:none;cursor:pointer;position:relative;padding-right:34px}.role summary::-webkit-details-marker{display:none}
+.role summary::after{content:"+";position:absolute;right:0;top:-4px;font-size:1.7rem;color:var(--mark);transition:transform .3s}.role[open] summary::after{transform:rotate(45deg)}
+.role{margin-top:0;transition:opacity .4s}.role summary:hover h3{color:var(--mark)}
+.now{font:600 .7rem "Public Sans",sans-serif;background:linear-gradient(120deg,#7c3aed,#3b5bdb);color:#fff;border-radius:99px;padding:3px 10px;vertical-align:middle}
+article,.chap,.tiles a{background:radial-gradient(280px circle at var(--mx,50%) var(--my,-80%),#6a5cf033,transparent),var(--card)}
+</style>
+</head>
+<body>
+<div id="intro" hidden><div><span>Messy data.</span></div><div><span>Clear answers.</span></div><div><span>A team that delivers.</span></div><small>Rachit Kathuria. Tap to skip.</small></div>
+<header><nav class="wrap"><strong>Rachit Kathuria</strong><div><a href="#home">Home</a><a href="#story">Story</a><a href="#work">Work</a><a href="#journey">Journey</a><a href="#skills">Skills</a></div></nav></header>
+<main class="wrap">
+<div id="home" data-page="home"><div class="hero">
+<div>
+<h1>I turn scattered records into clear decisions.</h1>
+<p>I’m Rachit, a Big Data Analytics undergraduate at NSUT. I build dashboards and software, and I lead the people who make projects happen. What would you like to see?</p>
+<div class="lens" role="group" aria-label="Focus the portfolio">
+<button data-l="all" aria-pressed="true">Everything</button><button data-l="a" aria-pressed="false">Analytics</button><button data-l="e" aria-pressed="false">Engineering</button><button data-l="l" aria-pressed="false">Leadership</button>
+</div>
+</div>
+<div class="q" id="q"><code>SELECT * FROM rachit<br>WHERE focus = <b id="qf">'everything'</b>;</code><div id="rows" aria-live="polite"></div></div>
+</div>
+
+<div class="grid tiles"><a href="#work"><b>3</b>projects to open</a><a href="#journey"><b>30+</b>member team led</a><a href="#journey"><b>20+</b>development initiatives run</a></div></div>
+<div class="stats" data-page="stats"><div><b data-n="30">0</b>member leadership team led</div><div><b data-n="20">0</b>professional development initiatives run</div><div><b data-n="200">0</b>projects and initiatives coordinated</div><div><b data-n="2500">0</b>participant engagements overseen</div></div>
+<section id="story" data-page="story"><h2>Three things I do</h2><div class="chaps">
+<div class="chap" style="--i:0"><p class="tech">01</p><h3>Data</h3><p>I built a recruitment dashboard that follows candidates from application to hiring, and automated its reporting by connecting Excel to Power BI through Power Query.</p><p>At Ada Tech I kept hundreds of admission records accurate, and in the Deloitte simulation I built a Tableau dashboard to explain findings.</p></div>
+<div class="chap" style="--i:1"><p class="tech">02</p><h3>Code</h3><p>For Smart India Hackathon 2025 I built an internship recommender using TF-IDF and cosine similarity, with Flask APIs and a SQL backend.</p><p>I work in Python, C++ and SQL, and I’m currently learning system design.</p></div>
+<div class="chap" style="--i:2"><p class="tech">03</p><h3>People</h3><p>As Vice President I led a 30+ member team and interviewed 30+ prospective members. Before that I ran 20+ professional development initiatives.</p><p>Today I serve as Club Mentor and District Chair for Vocational Services, RID 3011.</p></div></div></section>
+<section id="work" data-page="work"><h2>Things I’ve built</h2>
+<div class="grid">
+<article class="item" data-t="a e"><h3>TalentPulse</h3><p class="tech">Python, SQL, Power BI, machine learning</p><p>An interactive study of what data and AI jobs in India ask for, built from 6,409 job postings across five data roles.</p><div class="pl"><a class="btn" href="https://rachitkathuria-14.github.io/talentpulse/" target="_blank" rel="noopener noreferrer">View live site</a><a class="btn ghost" href="https://github.com/RachitKathuria-14/talentpulse" target="_blank" rel="noopener noreferrer">View code on GitHub</a></div>
+<details><summary>What’s inside</summary><ul><li>Cleaned 103,657 raw rows down to 6,409 relevant postings.</li><li>Skill, salary and city explorers, plus a skill network and a skill-gap checker.</li><li>A role classifier using TF-IDF and logistic regression, with 0.70 macro F1 on companies it hadn’t seen.</li><li>Honest limits section: only 9.5% of postings state a salary.</li></ul></details></article>
+<article class="item" data-t="a"><h3>Sales Internship Tracker Dashboard</h3><p class="tech">Power BI, Excel, Power Query</p><p>An interactive recruitment dashboard that tracks candidates from application through hiring.</p>
+<details><summary>How it works</summary><ul><li>Excel datasets feed Power BI.</li><li>Power Query transforms the data.</li><li>Automated reporting cuts manual effort.</li></ul></details></article>
+<article class="item" data-t="e a"><h3>AI Internship Recommendation Platform</h3><p class="tech">Python, Flask, SQL, Flutter, ML</p><p>A group project for Smart India Hackathon 2025 that matches students to internships. It cleared the college round.</p><div class="pl"><a class="btn ghost" href="https://github.com/AadiJain101/project2" target="_blank" rel="noopener noreferrer">View code on GitHub</a></div>
+<details><summary>How it works</summary><ul><li>Recommendations use TF-IDF and cosine similarity.</li><li>Flask REST APIs and a SQL backend handle profiles.</li><li>Includes multilingual support and secure authentication.</li></ul></details></article>
+</div></section>
+
+<div id="journey" data-page="journey"><section><h2>Where I’ve shown up</h2>
+<p class="mute">Tap a role to open the details.</p><div class="cols">
+<div class="col"><h3 class="ch">Experience</h3><div class="time">
+<details class="role item" data-t="a" open><summary><h3>Sales &amp; Marketing Intern</h3><small>Ada Tech (BVIMR), New Delhi. Jun – Aug 2025</small></summary><ul><li>Maintained hundreds of applicant and admission records in Excel.</li><li>Built lead-tracking and operations reports for management.</li><li>Coordinated with prospective students and parents.</li></ul></details>
+<p class="sub">Virtual experience</p>
+<details class="role item" data-t="a"><summary><h3>Data Analytics Job Simulation</h3><small>Deloitte Australia on Forage. Dec 2026</small></summary><ul><li>Completed a job simulation covering data analysis and forensic technology.</li><li>Built a Tableau dashboard to communicate findings.</li><li>Used Excel to classify data and draw business conclusions.</li></ul></details>
+<details class="role item" data-t="a"><summary><h3>Quantitative Research Virtual Experience</h3><small>J.P. Morgan on Forage</small></summary><ul><li>Applied quantitative techniques to business problems using real-world datasets.</li><li>Practised data-driven decision-making and financial analysis.</li></ul></details>
+</div></div>
+<div class="col"><h3 class="ch">Leadership</h3><div class="time">
+<div class="role item" data-t="l"><h3>District Chair, Vocational Services <span class="now">Now</span></h3><small>Rotaract, RID 3011. Rotary Year 2026–27</small></div>
+<div class="role item" data-t="l"><h3>Club Mentor <span class="now">Now</span></h3><small>Rotaract Club of NSIT Regency. Jul 2026 – Present</small></div>
+<details class="role item" data-t="l" open><summary><h3>Vice President</h3><small>Rotaract Club of Delhi Genesis Midwest. Jul 2025 – Jun 2026</small></summary><ul><li>Led a leadership team of 30+ members across service avenues.</li><li>Interviewed and screened 30+ prospective members each cycle.</li><li>Coordinated volunteers across 200+ projects and initiatives.</li></ul></details>
+<details class="role item" data-t="l"><summary><h3>Director, Vocational Services &amp; Professional Development</h3><small>Rotaract Club of Delhi Genesis Midwest. Jan 2024 – Jun 2025</small></summary><ul><li>Ran volunteer teams for 20+ professional development initiatives.</li><li>Connected students with internships through OppoRotaract.</li></ul></details>
+</div></div></div></section></div>
+<div class="mq" aria-hidden="true"><div><span>Python</span><span>C++</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Power Query</span><span>Flask</span><span>Git</span><span>Figma</span><span>Python</span><span>C++</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Power Query</span><span>Flask</span><span>Git</span><span>Figma</span></div></div>
+<section id="skills" data-page="skills"><h2>What I work with</h2><p class="mute">Tap a skill to see where I’ve used it.</p><div id="chips"></div><article id="used" aria-live="polite">Pick a skill above.</article></section>
+<section id="education" data-page="education"><h2>Where I study</h2><div class="time"><div class="role"><h3>Netaji Subhas University of Technology, New Delhi</h3><small>B.Tech, Computer Science and Big Data Analytics. Expected 2028</small></div><div class="role"><h3>Hansraj Model School, Punjabi Bagh</h3><small>CBSE Class XII. 2024</small></div></div></section>
+<p class="big rv">Open to <em>analyst, software</em> and <em>operations</em> internships.</p>
+</main>
+<footer class="wrap"><div class="links"><a href="https://linkedin.com/in/rachitkathuria" target="_blank" rel="noopener"><i>in</i>LinkedIn</a><a href="mailto:rachitkathuria4@gmail.com"><i>@</i>Email</a></div>
+<p class="mute">© <span id="yr"></span> Rachit Kathuria</p></footer>
+<script>
+const $=i=>document.getElementById(i),all=q=>document.querySelectorAll(q);
+$('yr').textContent=new Date().getFullYear();
+const R={all:[['District Chair','2026–27','journey'],['TalentPulse','6,409 job postings','work'],['Recommendation platform','SIH 2025','work'],['Tracker dashboard','Power BI','work'],['Skills','Tap to explore','skills']],
+a:[['TalentPulse','Job-market study','work'],['Tracker dashboard','Power BI','work'],['Deloitte simulation','Tableau','journey'],['J.P. Morgan experience','Quantitative','journey'],['Ada Tech internship','Excel','journey']],
+e:[['TalentPulse','Python, ML','work'],['Recommendation platform','Python, Flask','work'],['REST APIs and backend','Flask, SQL','work'],['Core CS','DSA, DBMS, OOP','skills']],
+l:[['District Chair','RID 3011','journey'],['Club Mentor','NSIT Regency','journey'],['Vice President','30+ team','journey'],['Vocational Director','20+ initiatives','journey']]};
+const N={all:'everything',a:'analytics',e:'engineering',l:'leadership'};
+function lens(m){
+ all('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===m));
+ all('.item').forEach(el=>{const off=m!=='all'&&!el.dataset.t.includes(m);el.classList.toggle('off',off);if(el.parentNode.className==='grid')el.style.order=off?1:0});
+ $('qf').textContent="'"+N[m]+"'";
+ $('rows').innerHTML=R[m].map((r,i)=>`<a href="#${r[2]}" style="animation-delay:${i*.09}s"><strong>${r[0]}</strong><span>${r[1]}</span></a>`).join('')
+}
+all('[data-l]').forEach(b=>b.onclick=()=>lens(b.dataset.l));lens('all');
+const q=$('q');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ q.onpointermove=e=>{if(e.pointerType!=='mouse')return;const r=q.getBoundingClientRect();q.style.transform=`perspective(900px) rotateY(${(e.clientX-r.left-r.width/2)/60}deg) rotateX(${(r.height/2-e.clientY+r.top)/60}deg)`};
+ q.onpointerleave=()=>q.style.transform=''}
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)all('nav a').forEach(a=>a.hash==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-35% 0px -60% 0px'});
+all('[data-page]').forEach(e=>spy.observe(e));
+const dash='Sales Internship Tracker Dashboard',rec='AI Internship Recommendation Platform';
+const S={'Power BI':dash+', TalentPulse','Power Query':dash,'Excel':dash+', Ada Tech internship, Deloitte simulation','Tableau':'Deloitte data analytics job simulation','Python':rec+', TalentPulse','Flask':rec,'SQL':rec+', TalentPulse','Flutter':rec,'C++':'One of my programming languages','DSA':'Core computer science','DBMS':'Core computer science','OOP':'Core computer science','System design':'Currently learning','Git and GitHub':'Tools I use','Figma':'Tools I use','Canva':'Tools I use','Google Workspace':'Tools I use'};
+for(const k in S){const b=document.createElement('button');b.textContent=k;b.setAttribute('aria-pressed',false);b.onclick=()=>{all('#chips button').forEach(o=>o.setAttribute('aria-pressed',o===b));$('used').textContent=k+': '+S[k]};$('chips').append(b)}
+if('IntersectionObserver'in window){
+ document.documentElement.classList.add('js');
+ const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('seen')),{threshold:.15});
+ all('.role').forEach(r=>o.observe(r));
+}
+</script>
+<script>
+(()=>{const i=document.getElementById('intro'),h=document.documentElement;let seen;
+try{seen=sessionStorage.getItem('intro')}catch(e){}
+if(seen||!['','#home'].includes(location.hash)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+i.hidden=false;h.classList.add('intro');
+let done=false;const end=()=>{if(done)return;done=true;i.classList.add('gone');h.classList.remove('intro');setTimeout(()=>i.remove(),950);try{sessionStorage.setItem('intro','1')}catch(e){}};
+i.onclick=end;addEventListener('keydown',end,{once:true});setTimeout(end,2800)})();
+</script>
+<canvas id="sky" aria-hidden="true" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;pointer-events:none"></canvas>
+<script>
+(()=>{const c=document.getElementById('sky'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,S=[],m=null,next=3000,last=0;
+function size(){W=c.clientWidth;H=c.clientHeight;const r=devicePixelRatio||1;c.width=W*r;c.height=H*r;x.setTransform(r,0,0,r,0,0);
+S=Array.from({length:Math.min(260,W*H/5000|0)},()=>{const d=Math.random();return{x:Math.random()*W,y:Math.random()*H,d,r:.4+d*d*1.5,p:Math.random()*7,c:d>.85?'#8fa8ff':d>.7?'#c4b5ff':'#fff'}});if(still)draw(0)}
+function draw(t){const dt=Math.min(t-last,50);last=t;x.clearRect(0,0,W,H);
+for(const s of S){const y=((s.y-t*.004*(.3+s.d)-scrollY*s.d*.15)%H+H)%H;x.globalAlpha=.35+.55*Math.abs(Math.sin(t/(700+s.d*900)+s.p));x.fillStyle=s.c;x.beginPath();x.arc(s.x,y,s.r,0,7);x.fill()}
+if(!still&&t>next){m={x:W*(.3+Math.random()*.7),y:Math.random()*H*.4,a:1};next=t+4000+Math.random()*4000}
+if(m){const g=x.createLinearGradient(m.x,m.y,m.x+110,m.y-55);g.addColorStop(0,'#dcd6ff');g.addColorStop(1,'transparent');x.globalAlpha=m.a;x.strokeStyle=g;x.lineWidth=1.6;x.beginPath();x.moveTo(m.x,m.y);x.lineTo(m.x+110,m.y-55);x.stroke();m.x-=dt*.6;m.y+=dt*.3;m.a-=dt/900;if(m.a<=0)m=null}
+if(!still)requestAnimationFrame(draw)}
+addEventListener('resize',size);size();if(!still)requestAnimationFrame(draw)})();
+</script>
+<div id="bar"></div>
+<script>
+(()=>{const all=q=>document.querySelectorAll(q);
+all('h2,article,.tiles a,.role,#chips,.stats>div,.chap,.skills p,.mq').forEach(e=>e.classList.add('rv'));
+const fmt=n=>n>=1000?n.toLocaleString('en-IN'):n;
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('seen');o.unobserve(t);const b=t.querySelector&&t.querySelector('[data-n]');if(b){const n=+b.dataset.n,s=performance.now();const f=now=>{const k=Math.min((now-s)/1400,1);b.textContent=fmt(Math.round(n*(1-Math.pow(1-k,3))))+(k===1?'+':'');k<1&&requestAnimationFrame(f)};matchMedia('(prefers-reduced-motion: reduce)').matches?b.textContent=fmt(n)+'+':requestAnimationFrame(f)}}),{threshold:.12});
+all('.rv').forEach(e=>o.observe(e));
+let tick=false;const up=()=>{tick=false;const d=document.documentElement,h=d.scrollHeight-innerHeight;d.style.setProperty('--p',h>0?scrollY/h:0);d.style.setProperty('--sy',Math.min(scrollY,650))};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(up)}},{passive:true});up()})();
+</script>
+<script>
+document.addEventListener('pointermove',e=>{const a=e.target.closest&&e.target.closest('article,.chap,.tiles a');if(a){const r=a.getBoundingClientRect();a.style.setProperty('--mx',e.clientX-r.left+'px');a.style.setProperty('--my',e.clientY-r.top+'px')}});
+</script>
+</body>
+</html>
